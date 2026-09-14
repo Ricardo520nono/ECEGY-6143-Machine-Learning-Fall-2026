@@ -1,0 +1,31 @@
+# Local state and credentials
+.DS_Store
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+node_modules/
+# Materials and personal submissions require explicit per-file review
+private/
+solutions/
+submissions/
+answers/
+screenshots/
+assignments/**/solutions/
+assignments/**/answers/
+assignments/**/submissions/
+*.pdf
+*.png
+*.jpg
+*.jpeg
+*.ipynb
+*.docx
+*.pptx
+*.zip
+# Temporary authoring data stays outside version control
+draft_*/
+tmp/
