@@ -16,7 +16,7 @@ NYU · Fall 2026 · Fraida Fund
 
 ## 当前范围
 
-已浏览 syllabus、Week 0 材料、Week 1 Overview 和世博会课前阅读。尚未核实视频观看、Notebook 运行、知识掌握或作业完成。详细状态见 progress.md。
+已浏览 syllabus、Week 0 材料、Week 1 Overview 和世博会课前阅读；Lecture 1.1 课件已逐页讲完，笔记见 [notes/L1.1-intro-ml](notes/L1.1-intro-ml/README.md)。尚未核实视频观看、Notebook 运行或作业完成。详细状态见 progress.md。
 
 ## 文件边界
 

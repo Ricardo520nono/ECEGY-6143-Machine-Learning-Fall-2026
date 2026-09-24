@@ -1,6 +1,6 @@
 # ECE-GY 6143 学习进度
 
-最后记录：2026-09-14。以下来自本对话、已读材料及工具检查；浏览不等于掌握或完成。
+最后记录：2026-09-23。以下来自本对话、已读材料及工具检查；浏览不等于掌握或完成。
 
 ## 课程与位置
 - NYU ECE-GY 6143 Introduction to Machine Learning，Fall 2026；教师 Fraida Fund。
@@ -10,7 +10,8 @@
 - GitHub 私有仓库：https://github.com/Ricardo520nono/ECEGY-6143-Machine-Learning-Fall-2026
 - 飞书课程索引：https://my.feishu.cn/docx/C5mcdvjG8oMhm2xJMu4cvruXnIf
 - 飞书索引已创建并回读核验；链接分享已关闭，协作者列表仅本人。
-- notes/index.md 对应飞书索引；详细 Lecture 笔记尚未整理。
+- notes/index.md 对应飞书索引。
+- Lecture 1.1 笔记：飞书 https://my.feishu.cn/docx/X0JudDsPmo2FtaxXZS6c9N2Cncg ；GitHub notes/L1.1-intro-ml/（README + M1–M4 知识点/自测，2026-09-23 建立并回读核验）。
 
 ## 已浏览与讨论范围
 - syllabus 已整体读取并介绍评分、节奏、考试、AI/合作要求。
@@ -18,7 +19,10 @@
 - Python tutorial：https://colab.research.google.com/github/ffund/ml-notebooks/blob/master/notebooks/1-python-numpy-tutorial.ipynb
 - Colab tour：https://colab.research.google.com/github/ffund/ml-notebooks/blob/master/notebooks/1-colab-tour.ipynb
 - Week 1 Overview：已介绍课前阅读、两组各约 75 分钟的 Colab 视频、理论课、office hours 和 HW1。
-- Week 1 世博会阅读：已阅读全文并概述手写识别案例及末尾四个思考问题；尚未逐题讨论或记录用户答案。
+- Week 1 世博会阅读：已阅读全文并概述手写识别案例及末尾四个思考问题；Q1（是不是 ML）已在 Lecture 1.1 p6 讨论，Q2–Q4 未讨论。
+- Lecture 1.1 Intro to ML（课件 15 页，本地 课件/Week1/Slides_notes_ Introduction to Machine Learning - Machine Learning FA26.pdf）：2026-09-23 按页逐讲完成 p1–15。
+  - 理解检查：最高气温 → regression、会不会下雨 → classification，答对；p12 矩阵形式第一次没看懂，用 Excel 表重讲后能完整复述；`x_{4,2}` 答对；「取学生 3」写成 `X[3, :]`（NumPy 0-index 差一位，已纠正为 `X[2]`）。
+  - 自测题已写入笔记，尚未做过，掌握程度未验证。
 - 未验证用户已观看视频、运行 Notebook、完成课前阅读或掌握其中概念；尚无理解检查记录。
 
 ## 作业状态
@@ -39,4 +43,6 @@
 - 飞书与 GitHub 均须维护；仅在明确整理触发时更新笔记，不打断每次讲解。
 
 ## 下一步
-继续用户指定的 Week 1 材料，或讨论世博会案例的第一个问题；尚未进入 HW1 实操。
+- 讲 L1.2 Working with Data（本地 课件/Week1/L1.2-working-with-data，18 页），与 HW1 的 Python + NumPy 更相关。
+- 可选：做 L1.1 自测题做 retrieval practice。
+- HW1 截止 2026-09-27（周日）23:59：instructions 未读、完成状态未记录。

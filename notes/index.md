@@ -1,6 +1,6 @@
 # ECE-GY 6143 Machine Learning｜Fall 2026 课程笔记索引
 
-用于本课程日常查阅和恢复学习进度。记录日期：2026-09-14。当前已浏览课程安排与部分课前材料；浏览过不代表已经掌握或完成练习。
+用于本课程日常查阅和恢复学习进度。记录日期：2026-09-23。当前已浏览课程安排与部分课前材料；浏览过不代表已经掌握或完成练习。
 
 ## 课程与资料入口
 
@@ -13,14 +13,18 @@ NYU ECE-GY 6143 Introduction to Machine Learning，Fall 2026。教师：Fraida F
 
 ## Lecture 笔记目录
 
-目前尚未整理完整 Lecture 笔记。后续按“ECE-GY 6143 Lecture N 笔记｜主题”建立独立文档，并在这里添加链接；不把尚未学习的内容记为已完成。
+| Lecture | 飞书 | GitHub | 状态 |
+| --- | --- | --- | --- |
+| 1.1 Intro to ML | [飞书笔记](https://my.feishu.cn/docx/X0JudDsPmo2FtaxXZS6c9N2Cncg) | [L1.1-intro-ml/](L1.1-intro-ml/README.md) | p1–15 已逐页讲完（2026-09-23），含自测 |
+
+后续 Lecture 按同样格式建立独立文档并在这里添加链接；不把尚未学习的内容记为已完成。
 
 ## 当前学习进度
 
 - 已介绍 syllabus 的课程节奏、评分、考试及合作与 AI 要求。
 - 已介绍 Week 0 四项材料：Python + NumPy tutorial、Colab tour、Prerequisite review、X0 Tour of PrairieLearn。
-- 已介绍 Week 1 Overview 和 1964 World's Fair 课前阅读，尚未逐题讨论阅读末尾的思考问题。
-- 尚未验证视频观看、Notebook 运行、知识掌握或作业完成；尚无理解检查记录。
+- 已介绍 Week 1 Overview 和 1964 World's Fair 课前阅读；阅读 Q1（是不是 ML）已在 Lecture 1.1 p6 讨论，Q2–Q4 未讨论。
+- 2026-09-23：Lecture 1.1 课件 p1–15 已逐页讲解；讲解中检查题：regression / classification 判断答对，矩阵 indexing 答对 1 题，NumPy 0-index 错 1 题（已纠正）。视频观看、Notebook 运行、作业完成仍未验证。
 
 ## 作业与未解决事项
 
@@ -39,6 +43,6 @@ NYU ECE-GY 6143 Introduction to Machine Learning，Fall 2026。教师：Fraida F
 
 ## 下一步
 
-继续用户指定的 Week 1 材料或讨论世博会阅读问题；尚未进入 HW1 实操。
+下一讲 L1.2 Working with Data（18 页，与 HW1 的 Python + NumPy 更相关）；HW1 截止 2026-09-27 23:59，完成状态未记录。
 
 飞书原文：https://my.feishu.cn/docx/C5mcdvjG8oMhm2xJMu4cvruXnIf
