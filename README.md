@@ -8,6 +8,7 @@ NYU · Fall 2026 · Fraida Fund
 
 - [飞书课程笔记索引](https://my.feishu.cn/docx/C5mcdvjG8oMhm2xJMu4cvruXnIf)：日常阅读和复习入口。
 - [索引的 Markdown 副本](notes/index.md)：与飞书索引保持核心内容一致。
+- [Python Reference 离线练习站](reference-site/README.md)：Q1 参考资料界面复刻、函数查询与练习倒计时。
 - [学习进度](progress.md)：已浏览范围、未验证项目、作业状态和下一步。
 - [学习协作约定](AGENTS.md)：教学节奏、实操、笔记同步和上传边界。
 - [原始课件目录说明](lectures/README.md)

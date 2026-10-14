@@ -1,0 +1,560 @@
+{
+  "builtAt": "2026-10-14T21:15:55.236427+00:00",
+  "count": 58,
+  "pages": [
+    {
+      "id": "numpy.array",
+      "library": "NumPy",
+      "title": "numpy.array",
+      "description": "An array, any object exposing the array interface, an object whose __array__ method returns an array, or any (nested) sequence.\nIf object is a scalar, a 0-dimensional array containing object is\nreturned.",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.array.html",
+      "sourceTitle": "numpy.array — NumPy v2.4 Manual",
+      "sha256": "6a980f5bb0509aeac54ba14711e5da708957bac216d1720e9562db758bd0db3c"
+    },
+    {
+      "id": "numpy.asarray",
+      "library": "NumPy",
+      "title": "numpy.asarray",
+      "description": "Convert the input to an array.",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.asarray.html",
+      "sourceTitle": "numpy.asarray — NumPy v2.4 Manual",
+      "sha256": "811f227c91194cb886fc98b4741ece2fb4a9b46c92862e5ea7511613059253a2"
+    },
+    {
+      "id": "numpy.reshape",
+      "library": "NumPy",
+      "title": "numpy.reshape",
+      "description": "Gives a new shape to an array without changing its data.",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.reshape.html",
+      "sourceTitle": "numpy.reshape — NumPy v2.4 Manual",
+      "sha256": "faa6a11a95d4a0425be194fdd142a62a44ec9f2c5976644a624d3f6ff5e29c56"
+    },
+    {
+      "id": "numpy.where",
+      "library": "NumPy",
+      "title": "numpy.where",
+      "description": "Return elements chosen from x or y depending on condition .",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.where.html",
+      "sourceTitle": "numpy.where — NumPy v2.4 Manual",
+      "sha256": "279edb59d385e6ca5992d84436aee883b71abf97b870bd555d60eae690f330ef"
+    },
+    {
+      "id": "numpy.argsort",
+      "library": "NumPy",
+      "title": "numpy.argsort",
+      "description": "Returns the indices that would sort an array.",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.argsort.html",
+      "sourceTitle": "numpy.argsort — NumPy v2.4 Manual",
+      "sha256": "ce3434ceef178e2d99a3008b21bb65909b69c707456617d63eaf0b142c81d74e"
+    },
+    {
+      "id": "numpy.argmax",
+      "library": "NumPy",
+      "title": "numpy.argmax",
+      "description": "Returns the indices of the maximum values along an axis.",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.argmax.html",
+      "sourceTitle": "numpy.argmax — NumPy v2.4 Manual",
+      "sha256": "3d4c2fd2a2c0043e097380845188cee8360d2dc4bff58d5dd09232abfb73b72d"
+    },
+    {
+      "id": "numpy.argmin",
+      "library": "NumPy",
+      "title": "numpy.argmin",
+      "description": "Returns the indices of the minimum values along an axis.",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.argmin.html",
+      "sourceTitle": "numpy.argmin — NumPy v2.4 Manual",
+      "sha256": "ae8e2508be37e3cb4f38ae31acd7c32c36c8db5b3846efdd5762792ea458c90f"
+    },
+    {
+      "id": "numpy.mean",
+      "library": "NumPy",
+      "title": "numpy.mean",
+      "description": "Compute the arithmetic mean along the specified axis.",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.mean.html",
+      "sourceTitle": "numpy.mean — NumPy v2.4 Manual",
+      "sha256": "828e6231b3356a4c0eb3afef220bf5269ee1472ca6d3227aa6db75d8287198a5"
+    },
+    {
+      "id": "numpy.std",
+      "library": "NumPy",
+      "title": "numpy.std",
+      "description": "Compute the standard deviation along the specified axis.",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.std.html",
+      "sourceTitle": "numpy.std — NumPy v2.4 Manual",
+      "sha256": "f1629f88e0f7a60106d4fea322f0e7f63865715a6b5baf5128195bfa179c4cef"
+    },
+    {
+      "id": "numpy.zeros",
+      "library": "NumPy",
+      "title": "numpy.zeros",
+      "description": "Return a new array of given shape and type, filled with zeros.",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.zeros.html",
+      "sourceTitle": "numpy.zeros — NumPy v2.4 Manual",
+      "sha256": "4ebfddf7b0f9d575bbd7780c26daaf7140d9aa193ff3768138fdbf70a47c54c1"
+    },
+    {
+      "id": "numpy.sqrt",
+      "library": "NumPy",
+      "title": "numpy.sqrt",
+      "description": "Return the non-negative square-root of an array, element-wise.",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.sqrt.html",
+      "sourceTitle": "numpy.sqrt — NumPy v2.4 Manual",
+      "sha256": "2332b611b3df982c5bdb5e6091e38a62f0ceae1f170145afab3bd100c5277a9d"
+    },
+    {
+      "id": "numpy.column_stack",
+      "library": "NumPy",
+      "title": "numpy.column_stack",
+      "description": "Stack 1-D arrays as columns into a 2-D array.",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.column_stack.html",
+      "sourceTitle": "numpy.column_stack — NumPy v2.4 Manual",
+      "sha256": "f244af1ea7db0988d79e05130c804c428099548bbd52b5d21bed7a5b68196794"
+    },
+    {
+      "id": "numpy.concatenate",
+      "library": "NumPy",
+      "title": "numpy.concatenate",
+      "description": "Join a sequence of arrays along an existing axis.",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.concatenate.html",
+      "sourceTitle": "numpy.concatenate — NumPy v2.4 Manual",
+      "sha256": "eb7defb4a4ab777ba284166e6780421052b5859e1206efe2c0d67e1e32feb281"
+    },
+    {
+      "id": "numpy.ndarray.astype",
+      "library": "NumPy",
+      "title": "numpy.ndarray.astype",
+      "description": "Copy of the array, cast to a specified type.",
+      "source": "https://numpy.org/doc/2.4/reference/generated/numpy.ndarray.astype.html",
+      "sourceTitle": "numpy.ndarray.astype — NumPy v2.4 Manual",
+      "sha256": "530c603e4450166fc0d1cce4d7102a76f612942d787b161dca442a8fe7dec472"
+    },
+    {
+      "id": "pandas.read_csv",
+      "library": "pandas",
+      "title": "pandas.read_csv",
+      "description": "Read a comma-separated values (csv) file into DataFrame.",
+      "source": "https://pandas.pydata.org/pandas-docs/version/2.3.3/reference/api/pandas.read_csv.html",
+      "sourceTitle": "pandas.read_csv — pandas 2.3.3 documentation",
+      "sha256": "5991b40be9c3b0f25d876b616c5b6e817ed0ee93dace4d12b4b364e3dfdaedf7"
+    },
+    {
+      "id": "pandas.get_dummies",
+      "library": "pandas",
+      "title": "pandas.get_dummies",
+      "description": "Convert categorical variable into dummy/indicator variables.",
+      "source": "https://pandas.pydata.org/pandas-docs/version/2.3.3/reference/api/pandas.get_dummies.html",
+      "sourceTitle": "pandas.get_dummies — pandas 2.3.3 documentation",
+      "sha256": "7579ac991738d2049b8531b044f760d6eb6de70b4948c31b2dd74f1381fa9538"
+    },
+    {
+      "id": "pandas.concat",
+      "library": "pandas",
+      "title": "pandas.concat",
+      "description": "Concatenate pandas objects along a particular axis.",
+      "source": "https://pandas.pydata.org/pandas-docs/version/2.3.3/reference/api/pandas.concat.html",
+      "sourceTitle": "pandas.concat — pandas 2.3.3 documentation",
+      "sha256": "79ba84ad766c24192f89d0dcfb1a3c0e1d759da47fbf99e50ffc5c8d8f6157ca"
+    },
+    {
+      "id": "pandas.DataFrame",
+      "library": "pandas",
+      "title": "pandas.DataFrame",
+      "description": "Two-dimensional, size-mutable, potentially heterogeneous tabular data.",
+      "source": "https://pandas.pydata.org/pandas-docs/version/2.3.3/reference/api/pandas.DataFrame.html",
+      "sourceTitle": "pandas.DataFrame — pandas 2.3.3 documentation",
+      "sha256": "298dd923eed77bbb14916be6116ba0d826f6cce27ea68ebd6283b34133edbb18"
+    },
+    {
+      "id": "pandas.DataFrame.loc",
+      "library": "pandas",
+      "title": "pandas.DataFrame.loc",
+      "description": "Access a group of rows and columns by label(s) or a boolean array.",
+      "source": "https://pandas.pydata.org/pandas-docs/version/2.3.3/reference/api/pandas.DataFrame.loc.html",
+      "sourceTitle": "pandas.DataFrame.loc — pandas 2.3.3 documentation",
+      "sha256": "41ea1c174cd8ea245dc33ce31b311fe936c1dba1f166de153424a0ad8c8ddf2d"
+    },
+    {
+      "id": "pandas.DataFrame.iloc",
+      "library": "pandas",
+      "title": "pandas.DataFrame.iloc",
+      "description": "Purely integer-location based indexing for selection by position.",
+      "source": "https://pandas.pydata.org/pandas-docs/version/2.3.3/reference/api/pandas.DataFrame.iloc.html",
+      "sourceTitle": "pandas.DataFrame.iloc — pandas 2.3.3 documentation",
+      "sha256": "d17558e805b244820bcd03ebac7cbe95aeab591102496c04a48f4bbbe20afa36"
+    },
+    {
+      "id": "pandas.DataFrame.copy",
+      "library": "pandas",
+      "title": "pandas.DataFrame.copy",
+      "description": "Make a copy of this object’s indices and data.",
+      "source": "https://pandas.pydata.org/pandas-docs/version/2.3.3/reference/api/pandas.DataFrame.copy.html",
+      "sourceTitle": "pandas.DataFrame.copy — pandas 2.3.3 documentation",
+      "sha256": "c67bcad12648ff9fe83f3af8d680c68e04dd8d416aa3a3be2cbe66d94152be2c"
+    },
+    {
+      "id": "pandas.DataFrame.head",
+      "library": "pandas",
+      "title": "pandas.DataFrame.head",
+      "description": "This function returns the first n rows for the object based\non position. It is useful for quickly testing if your object\nhas the right type of data in it.",
+      "source": "https://pandas.pydata.org/pandas-docs/version/2.3.3/reference/api/pandas.DataFrame.head.html",
+      "sourceTitle": "pandas.DataFrame.head — pandas 2.3.3 documentation",
+      "sha256": "2d37a815c286681abbaa5a0e39578a7eb727552d34e4c00a081bb6ccd05f58d5"
+    },
+    {
+      "id": "pandas.DataFrame.groupby",
+      "library": "pandas",
+      "title": "pandas.DataFrame.groupby",
+      "description": "Group DataFrame using a mapper or by a Series of columns.",
+      "source": "https://pandas.pydata.org/pandas-docs/version/2.3.3/reference/api/pandas.DataFrame.groupby.html",
+      "sourceTitle": "pandas.DataFrame.groupby — pandas 2.3.3 documentation",
+      "sha256": "3ee4fb5b6ab1985bc898321a3e3938c66dd9354b967f0a40b9d04f84a395f6ac"
+    },
+    {
+      "id": "pandas.DataFrame.merge",
+      "library": "pandas",
+      "title": "pandas.DataFrame.merge",
+      "description": "Merge DataFrame or named Series objects with a database-style join.",
+      "source": "https://pandas.pydata.org/pandas-docs/version/2.3.3/reference/api/pandas.DataFrame.merge.html",
+      "sourceTitle": "pandas.DataFrame.merge — pandas 2.3.3 documentation",
+      "sha256": "1ff73648e37e55456ad7144e69499adbd576bb0d328f8ec0ad52605d3a588a56"
+    },
+    {
+      "id": "pandas.DataFrame.sort_values",
+      "library": "pandas",
+      "title": "pandas.DataFrame.sort_values",
+      "description": "Sort by the values along either axis.",
+      "source": "https://pandas.pydata.org/pandas-docs/version/2.3.3/reference/api/pandas.DataFrame.sort_values.html",
+      "sourceTitle": "pandas.DataFrame.sort_values — pandas 2.3.3 documentation",
+      "sha256": "23232818fcccad865abf8a2e188e1de5da8d14262665764d0d20a43cb3fff865"
+    },
+    {
+      "id": "pandas.DataFrame.assign",
+      "library": "pandas",
+      "title": "pandas.DataFrame.assign",
+      "description": "Assign new columns to a DataFrame.",
+      "source": "https://pandas.pydata.org/pandas-docs/version/2.3.3/reference/api/pandas.DataFrame.assign.html",
+      "sourceTitle": "pandas.DataFrame.assign — pandas 2.3.3 documentation",
+      "sha256": "160255758e67cedabaa5865f13fb048b4eeed6908ac6b16a0c33120ecf355211"
+    },
+    {
+      "id": "pandas.DataFrame.reindex",
+      "library": "pandas",
+      "title": "pandas.DataFrame.reindex",
+      "description": "Conform DataFrame to new index with optional filling logic.",
+      "source": "https://pandas.pydata.org/pandas-docs/version/2.3.3/reference/api/pandas.DataFrame.reindex.html",
+      "sourceTitle": "pandas.DataFrame.reindex — pandas 2.3.3 documentation",
+      "sha256": "5d4dab2ec9149ac4149dcee2a69715c60d3a9d1a6e60690a55da42a86dc0485f"
+    },
+    {
+      "id": "pandas.DataFrame.to_numpy",
+      "library": "pandas",
+      "title": "pandas.DataFrame.to_numpy",
+      "description": "Convert the DataFrame to a NumPy array.",
+      "source": "https://pandas.pydata.org/pandas-docs/version/2.3.3/reference/api/pandas.DataFrame.to_numpy.html",
+      "sourceTitle": "pandas.DataFrame.to_numpy — pandas 2.3.3 documentation",
+      "sha256": "66e2014ced5b00d979fc05a08b0ac52a7527cb736072ab41f36b7967842f0ae5"
+    },
+    {
+      "id": "pandas.Series.map",
+      "library": "pandas",
+      "title": "pandas.Series.map",
+      "description": "Map values of Series according to an input mapping or function.",
+      "source": "https://pandas.pydata.org/pandas-docs/version/2.3.3/reference/api/pandas.Series.map.html",
+      "sourceTitle": "pandas.Series.map — pandas 2.3.3 documentation",
+      "sha256": "2d8016297063c848a519f1fe9fbd81585525430e19db677977c3dd462c72dae2"
+    },
+    {
+      "id": "pandas.Series.astype",
+      "library": "pandas",
+      "title": "pandas.Series.astype",
+      "description": "Cast a pandas object to a specified dtype dtype .",
+      "source": "https://pandas.pydata.org/pandas-docs/version/2.3.3/reference/api/pandas.Series.astype.html",
+      "sourceTitle": "pandas.Series.astype — pandas 2.3.3 documentation",
+      "sha256": "2517ed0a391ac72cafa49ea87307a35a589e20b8635a0551f72b36469e84a460"
+    },
+    {
+      "id": "pandas.Series.value_counts",
+      "library": "pandas",
+      "title": "pandas.Series.value_counts",
+      "description": "Return a Series containing counts of unique values.",
+      "source": "https://pandas.pydata.org/pandas-docs/version/2.3.3/reference/api/pandas.Series.value_counts.html",
+      "sourceTitle": "pandas.Series.value_counts — pandas 2.3.3 documentation",
+      "sha256": "1bff9ce94dac7aa2d98d830428e83b186ff90d9d1b4a0298b55225f3b6a735a6"
+    },
+    {
+      "id": "pandas.Series.where",
+      "library": "pandas",
+      "title": "pandas.Series.where",
+      "description": "Replace values where the condition is False.",
+      "source": "https://pandas.pydata.org/pandas-docs/version/2.3.3/reference/api/pandas.Series.where.html",
+      "sourceTitle": "pandas.Series.where — pandas 2.3.3 documentation",
+      "sha256": "2e817a8ede34a847e84ab59ca8dd6667f605c3a1c6046ae1a46edfb477d3b169"
+    },
+    {
+      "id": "pandas.Series.fillna",
+      "library": "pandas",
+      "title": "pandas.Series.fillna",
+      "description": "Fill NA/NaN values using the specified method.",
+      "source": "https://pandas.pydata.org/pandas-docs/version/2.3.3/reference/api/pandas.Series.fillna.html",
+      "sourceTitle": "pandas.Series.fillna — pandas 2.3.3 documentation",
+      "sha256": "fc9f325cb6e0413e14ab8e11f0c36786fa1651406ad12cb4713123519fe15101"
+    },
+    {
+      "id": "pandas.Series.idxmax",
+      "library": "pandas",
+      "title": "pandas.Series.idxmax",
+      "description": "Return the row label of the maximum value.",
+      "source": "https://pandas.pydata.org/pandas-docs/version/2.3.3/reference/api/pandas.Series.idxmax.html",
+      "sourceTitle": "pandas.Series.idxmax — pandas 2.3.3 documentation",
+      "sha256": "ed160bac17942e34b01fcb4810f6947e4a37a4ddf1cffb248d062d289902ecad"
+    },
+    {
+      "id": "scipy.stats.sem",
+      "library": "SciPy",
+      "title": "scipy.stats.sem",
+      "description": "Compute standard error of the mean.",
+      "source": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.sem.html",
+      "sourceTitle": "sem — SciPy v1.18.0 Manual",
+      "sha256": "393db84b063c92e74858c9595139b5827c248849057fca9daec6d948640d5c9d"
+    },
+    {
+      "id": "scipy.stats.pearsonr",
+      "library": "SciPy",
+      "title": "scipy.stats.pearsonr",
+      "description": "Pearson correlation coefficient and p-value for testing non-correlation.",
+      "source": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.stats.pearsonr.html",
+      "sourceTitle": "pearsonr — SciPy v1.18.0 Manual",
+      "sha256": "9999856b875cf15abcad22654b16bd3d2801f89eef28b42a048114e93eac68c3"
+    },
+    {
+      "id": "scipy.linalg.lstsq",
+      "library": "SciPy",
+      "title": "scipy.linalg.lstsq",
+      "description": "Compute least-squares solution to the equation a @ x = b .",
+      "source": "https://docs.scipy.org/doc/scipy-1.18.0/reference/generated/scipy.linalg.lstsq.html",
+      "sourceTitle": "lstsq — SciPy v1.18.0 Manual",
+      "sha256": "ae198cbdd887a7736f64452230e97d72bfb3519513fee7e5abb6134af46a45dc"
+    },
+    {
+      "id": "matplotlib.pyplot.subplots",
+      "library": "Matplotlib",
+      "title": "matplotlib.pyplot.subplots",
+      "description": "Create a figure and a set of subplots.",
+      "source": "https://matplotlib.org/3.11.2/api/_as_gen/matplotlib.pyplot.subplots.html",
+      "sourceTitle": "matplotlib.pyplot.subplots — Matplotlib 3.11.2 documentation",
+      "sha256": "01af3b44564b1ba973081a3285e08b830d9dc827238889588c64a4e490d95a01"
+    },
+    {
+      "id": "matplotlib.pyplot.plot",
+      "library": "Matplotlib",
+      "title": "matplotlib.pyplot.plot",
+      "description": "Plot y versus x as lines and/or markers.",
+      "source": "https://matplotlib.org/3.11.2/api/_as_gen/matplotlib.pyplot.plot.html",
+      "sourceTitle": "matplotlib.pyplot.plot — Matplotlib 3.11.2 documentation",
+      "sha256": "401591a3d0b5b771c68c12b82ff3cf40607fe90844132674fd7b3f74522a0bd1"
+    },
+    {
+      "id": "matplotlib.pyplot.scatter",
+      "library": "Matplotlib",
+      "title": "matplotlib.pyplot.scatter",
+      "description": "A scatter plot of y vs. x with varying marker size and/or color.",
+      "source": "https://matplotlib.org/3.11.2/api/_as_gen/matplotlib.pyplot.scatter.html",
+      "sourceTitle": "matplotlib.pyplot.scatter — Matplotlib 3.11.2 documentation",
+      "sha256": "70cd2ac1047707643694ef1d076acc3c1096d9ecc9692e4dfe370e52f2e0d183"
+    },
+    {
+      "id": "matplotlib.pyplot.show",
+      "library": "Matplotlib",
+      "title": "matplotlib.pyplot.show",
+      "description": "Whether to wait for all figures to be closed before returning.",
+      "source": "https://matplotlib.org/3.11.2/api/_as_gen/matplotlib.pyplot.show.html",
+      "sourceTitle": "matplotlib.pyplot.show — Matplotlib 3.11.2 documentation",
+      "sha256": "4e9b57634cb6f8b5b17ea7cdb7cda1b62471b47e7c19cdf911a0ea5e07af7944"
+    },
+    {
+      "id": "sklearn.model_selection.train_test_split",
+      "library": "scikit-learn",
+      "title": "sklearn.model_selection.train_test_split",
+      "description": "Split arrays or matrices into random train and test subsets.",
+      "source": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.train_test_split.html",
+      "sourceTitle": "train_test_split — scikit-learn 1.9.1 documentation",
+      "sha256": "875fc7ad0dbc0323f1724bc9bb7271513c0b9bfafeaeb8d6cbb305f6db4b114d"
+    },
+    {
+      "id": "sklearn.model_selection.TimeSeriesSplit",
+      "library": "scikit-learn",
+      "title": "sklearn.model_selection.TimeSeriesSplit",
+      "description": "Time Series cross-validator.",
+      "source": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.TimeSeriesSplit.html",
+      "sourceTitle": "TimeSeriesSplit — scikit-learn 1.9.1 documentation",
+      "sha256": "bd5b51d06ac0ab50b62badb7d35de9bb2bdaa10a059235b3bf19cd17b57cdcc3"
+    },
+    {
+      "id": "sklearn.model_selection.KFold",
+      "library": "scikit-learn",
+      "title": "sklearn.model_selection.KFold",
+      "description": "Provides train/test indices to split data in train/test sets. Split\ndataset into k consecutive folds (without shuffling by default).",
+      "source": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.KFold.html",
+      "sourceTitle": "KFold — scikit-learn 1.9.1 documentation",
+      "sha256": "d01d65d3d14c3862d3f44c0cd185ce7c188df83aef8adfe04b4b0d51b842f3fc"
+    },
+    {
+      "id": "sklearn.model_selection.GroupKFold",
+      "library": "scikit-learn",
+      "title": "sklearn.model_selection.GroupKFold",
+      "description": "K-fold iterator variant with non-overlapping groups.",
+      "source": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.GroupKFold.html",
+      "sourceTitle": "GroupKFold — scikit-learn 1.9.1 documentation",
+      "sha256": "3b1650ea09f365c82decfa1bbf742b726ada91ea547a50e5e605836381df99b9"
+    },
+    {
+      "id": "sklearn.model_selection.cross_val_score",
+      "library": "scikit-learn",
+      "title": "sklearn.model_selection.cross_val_score",
+      "description": "Evaluate a score by cross-validation.",
+      "source": "https://scikit-learn.org/1.9/modules/generated/sklearn.model_selection.cross_val_score.html",
+      "sourceTitle": "cross_val_score — scikit-learn 1.9.1 documentation",
+      "sha256": "c9788511dd9cbb5e73ac8ebff9483600ff1a3c6fe7bcd2d585b1d56c7bb7d597"
+    },
+    {
+      "id": "sklearn.linear_model.LinearRegression",
+      "library": "scikit-learn",
+      "title": "sklearn.linear_model.LinearRegression",
+      "description": "Ordinary least squares Linear Regression.",
+      "source": "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.LinearRegression.html",
+      "sourceTitle": "LinearRegression — scikit-learn 1.9.1 documentation",
+      "sha256": "192db3a87703ff2ec4c10039b6e7e7d57dc8120cb5b9ec5a7e6d8bc9f823ea1e"
+    },
+    {
+      "id": "sklearn.linear_model.Ridge",
+      "library": "scikit-learn",
+      "title": "sklearn.linear_model.Ridge",
+      "description": "Linear least squares with l2 regularization.",
+      "source": "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.Ridge.html",
+      "sourceTitle": "Ridge — scikit-learn 1.9.1 documentation",
+      "sha256": "143244c41f38ba1f360c4bb9785e1b91be994cd16e4c6190d9bd72431c30405f"
+    },
+    {
+      "id": "sklearn.linear_model.Lasso",
+      "library": "scikit-learn",
+      "title": "sklearn.linear_model.Lasso",
+      "description": "Linear Model trained with L1 prior as regularizer (aka the Lasso).",
+      "source": "https://scikit-learn.org/1.9/modules/generated/sklearn.linear_model.Lasso.html",
+      "sourceTitle": "Lasso — scikit-learn 1.9.1 documentation",
+      "sha256": "0b8523e4555cb637186015634ff101205d16834d0292a6898a3d1ce564a9f5d7"
+    },
+    {
+      "id": "sklearn.metrics.r2_score",
+      "library": "scikit-learn",
+      "title": "sklearn.metrics.r2_score",
+      "description": "\\(R^2\\) (coefficient of determination) regression score function.",
+      "source": "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.r2_score.html",
+      "sourceTitle": "r2_score — scikit-learn 1.9.1 documentation",
+      "sha256": "ebbd0d3e9630e903b8e613c21c4d0e61fb5d8bbe54b14a77a9611fa8f3027c5a"
+    },
+    {
+      "id": "sklearn.metrics.mean_squared_error",
+      "library": "scikit-learn",
+      "title": "sklearn.metrics.mean_squared_error",
+      "description": "Mean squared error regression loss.",
+      "source": "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.mean_squared_error.html",
+      "sourceTitle": "mean_squared_error — scikit-learn 1.9.1 documentation",
+      "sha256": "b6ecad711cd969a1b8b19558cf344a0dccab6dd2f0e900ad5fb89f15de6cdbfa"
+    },
+    {
+      "id": "sklearn.metrics.roc_curve",
+      "library": "scikit-learn",
+      "title": "sklearn.metrics.roc_curve",
+      "description": "Compute Receiver operating characteristic (ROC).",
+      "source": "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.roc_curve.html",
+      "sourceTitle": "roc_curve — scikit-learn 1.9.1 documentation",
+      "sha256": "e9701e5d617a678c872173e8aa088abb623aef7aa293ae6829186247732657f4"
+    },
+    {
+      "id": "sklearn.metrics.confusion_matrix",
+      "library": "scikit-learn",
+      "title": "sklearn.metrics.confusion_matrix",
+      "description": "Compute confusion matrix to evaluate the accuracy of a classification.",
+      "source": "https://scikit-learn.org/1.9/modules/generated/sklearn.metrics.confusion_matrix.html",
+      "sourceTitle": "confusion_matrix — scikit-learn 1.9.1 documentation",
+      "sha256": "3767edae08c94f83890b88433c29cb87f572976a0986870de46e32e6a6cf0965"
+    },
+    {
+      "id": "sklearn.preprocessing.StandardScaler",
+      "library": "scikit-learn",
+      "title": "sklearn.preprocessing.StandardScaler",
+      "description": "Standardize features by removing the mean and scaling to unit variance.",
+      "source": "https://scikit-learn.org/1.9/modules/generated/sklearn.preprocessing.StandardScaler.html",
+      "sourceTitle": "StandardScaler — scikit-learn 1.9.1 documentation",
+      "sha256": "4740c4c33148c0c73cd96d88624cd7ae182043e08aadb58b96ad93855f2bcb91"
+    },
+    {
+      "id": "torch.nn.Module",
+      "library": "PyTorch",
+      "title": "torch.nn.Module",
+      "description": "Base class for all neural network modules.",
+      "source": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Module.html",
+      "sourceTitle": "Module — PyTorch 2.9 documentation",
+      "sha256": "c32dfb1104d446368e9e544c5f94a193cd30ef63e696272e0347797cd570887f"
+    },
+    {
+      "id": "torch.nn.Linear",
+      "library": "PyTorch",
+      "title": "torch.nn.Linear",
+      "description": "Applies an affine linear transformation to the incoming data: y = x A T + b y = xA^T + b y = x A T + b .",
+      "source": "https://docs.pytorch.org/docs/2.9/generated/torch.nn.Linear.html",
+      "sourceTitle": "Linear — PyTorch 2.9 documentation",
+      "sha256": "ed92176cf922ad68c28527e14188f87e6864d4d729f727f0ede5b10f66047969"
+    },
+    {
+      "id": "torch.optim.Adam",
+      "library": "PyTorch",
+      "title": "torch.optim.Adam",
+      "description": "Implements Adam algorithm.",
+      "source": "https://docs.pytorch.org/docs/2.9/generated/torch.optim.Adam.html",
+      "sourceTitle": "Adam — PyTorch 2.9 documentation",
+      "sha256": "693a441f2a120c8ec1a501e87a826f9e4ee2824d7f62ab3939209e76572fb608"
+    },
+    {
+      "id": "torch.utils.data.DataLoader",
+      "library": "PyTorch",
+      "title": "torch.utils.data.DataLoader",
+      "description": "Data loader combines a dataset and a sampler, and provides an iterable over the given dataset.",
+      "source": "https://docs.pytorch.org/docs/2.9/data.html",
+      "sourceTitle": "torch.utils.data — PyTorch 2.9 documentation",
+      "sha256": "ba3fce830eeafabce41736d272c5c601444ffc7c8f0e08d22095184d5f66b016"
+    }
+  ],
+  "licenses": [
+    {
+      "library": "NumPy",
+      "file": "vendor/numpy-LICENSE.txt",
+      "source": "https://raw.githubusercontent.com/numpy/numpy/main/LICENSE.txt"
+    },
+    {
+      "library": "pandas",
+      "file": "vendor/pandas-LICENSE.txt",
+      "source": "https://raw.githubusercontent.com/pandas-dev/pandas/main/LICENSE"
+    },
+    {
+      "library": "SciPy",
+      "file": "vendor/scipy-LICENSE.txt",
+      "source": "https://raw.githubusercontent.com/scipy/scipy/main/LICENSE.txt"
+    },
+    {
+      "library": "Matplotlib",
+      "file": "vendor/matplotlib-LICENSE.txt",
+      "source": "https://raw.githubusercontent.com/matplotlib/matplotlib/main/LICENSE/LICENSE"
+    },
+    {
+      "library": "scikit-learn",
+      "file": "vendor/scikit_learn-LICENSE.txt",
+      "source": "https://raw.githubusercontent.com/scikit-learn/scikit-learn/main/COPYING"
+    },
+    {
+      "library": "PyTorch",
+      "file": "vendor/pytorch-LICENSE.txt",
+      "source": "https://raw.githubusercontent.com/pytorch/pytorch/main/LICENSE"
+    }
+  ]
+}
