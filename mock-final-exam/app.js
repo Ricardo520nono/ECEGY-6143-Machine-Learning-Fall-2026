@@ -183,6 +183,62 @@
   document.getElementById("ref-modal-backdrop").addEventListener("click", closeRefModal);
 
   // =========================================================================
+  // 4-Page Final Exam Cheat Sheet Modal & Question Pointer Map
+  // =========================================================================
+  const CHEAT_SHEET_MAP = {
+    1:  { page: 3, box: "C1 / D6", note: "第 3–4 页 · C1 编程保命铁律 & D6 报错急救表" },
+    2:  { page: 2, box: "B5", note: "第 2 页 · B5 超参数复杂度方向总表 + One-SE 三步铁律" },
+    3:  { page: 3, box: "C1 + C2", note: "第 3 页 · C1 编程铁律 + C2 PyTorch 二分类完整模板" },
+    4:  { page: 1, box: "A5 + A3", note: "第 1 页 · A5 神经网络前向 ReLU 截断 + A3 Sigmoid 公式" },
+    5:  { page: 1, box: "A2 + A3", note: "第 1 页 · A2 一步梯度下降五步表格法（截距 w₀ 不加正则！）" },
+    6:  { page: 1, box: "A4", note: "第 1 页 · A4 分类阈值 τ 调优方向 + 公平性准则速查" },
+    7:  { page: 2, box: "B6", note: "第 2 页 · B6 GroupKFold 实体分组 + 折内标准化/选特征/ADASYN 零泄漏" },
+    8:  { page: 2, box: "B1–B3", note: "第 2 页 · B1 KNN量纲条纹 / B3 RBF γ 孤岛过拟合 / B2 单层树桩欠拟合" },
+    9:  { page: 2, box: "B2 + B4 + A1", note: "第 2 页 · B2 树外推死穴与尺度不变 + B4 自编码器 + 第 1 页 A1 LASSO" },
+    10: { page: 1, box: "A6", note: "第 1 页 · A6 Early stopping + 数据增广/Dropout + Shortcut 伪相关捷径" },
+    11: { page: 2, box: "B5 + B3", note: "第 2 页 · B5 超参数增大→更简单 vs 更复杂方向总表（含课件 K vs sklearn C）" },
+    12: { page: 2, box: "B3", note: "第 2 页 · B3 单侧几何间隔 γ、完整间隔带 2γ 与松弛变量 εᵢ/ξᵢ 分区图" },
+    13: { page: 1, box: "A6", note: "第 1 页 · A6 CNN 空间输出尺寸公式 + Conv2d / BatchNorm2d 可训练参数公式" },
+    14: { page: 2, box: "B2", note: "第 2 页 · B2 信息增益加权熵、RF 去相关降 ρ、Gradient Boosting 伪残差回归树" },
+    15: { page: 1, box: "A3 + A5 + A6", note: "第 1 页 · A3 线性可分 MLE vs MAP + A5 Sigmoid配平方损失不约分 + A6 冻结BN调.eval()" },
+    16: { page: 2, box: "B4", note: "第 2 页 · B4 PCA 中心化正交特征向量、K-means 局部极小、Word2Vec 自监督、GAN" },
+    17: { page: 4, box: "D1 – D4", note: "第 4 页 · D1→D2→D3→D4 压轴大题四步满分骨架" }
+  };
+
+  const csModal = document.getElementById("cs-modal");
+  const csPageImg = document.getElementById("cs-page-img");
+  const csPointerHint = document.getElementById("cs-pointer-hint");
+  const csViewer = document.getElementById("cs-viewer");
+
+  function setCheatSheetPage(pageNum, hintText) {
+    const p = Math.min(4, Math.max(1, Number(pageNum) || 1));
+    csPageImg.setAttribute("src", `./assets/cheatsheet/page-${p}.png`);
+    document.querySelectorAll("#cs-tabs .cs-tab").forEach((btn) => {
+      btn.classList.toggle("active", Number(btn.dataset.page) === p);
+    });
+    if (hintText !== undefined) csPointerHint.textContent = hintText || "";
+    if (csViewer) csViewer.scrollTop = 0;
+  }
+
+  function openCheatSheetModal(pageNum, hintText) {
+    setCheatSheetPage(pageNum || 1, hintText || "");
+    csModal.hidden = false;
+  }
+  function closeCheatSheetModal() {
+    csModal.hidden = true;
+  }
+
+  document.getElementById("nav-cs-btn").addEventListener("click", () => {
+    const map = currentQId ? CHEAT_SHEET_MAP[currentQId] : null;
+    openCheatSheetModal(map ? map.page : 1, map ? `当前 Q${currentQId} 定位：${map.note}` : "");
+  });
+  document.getElementById("close-cs-modal").addEventListener("click", closeCheatSheetModal);
+  document.getElementById("cs-modal-backdrop").addEventListener("click", closeCheatSheetModal);
+  document.querySelectorAll("#cs-tabs .cs-tab").forEach((btn) => {
+    btn.addEventListener("click", () => setCheatSheetPage(Number(btn.dataset.page)));
+  });
+
+  // =========================================================================
   // Built-in Scientific Calculator
   // =========================================================================
   const calcInput = document.getElementById("calc-input");
@@ -619,6 +675,15 @@
 
     const q1Btn = document.getElementById("q1-open-ref-btn");
     if (q1Btn) q1Btn.addEventListener("click", openRefModal);
+
+    // Cheat sheet pointer button
+    const qCsBtn = document.getElementById("open-q-cs-btn");
+    const csMap = CHEAT_SHEET_MAP[q.id] || { page: 1, box: "A1", note: "查看 4 页 Cheat Sheet" };
+    if (qCsBtn) {
+      qCsBtn.textContent = `📋 对照 Cheat Sheet (第${csMap.page}页 · ${csMap.box})`;
+      qCsBtn.title = csMap.note;
+      qCsBtn.onclick = () => openCheatSheetModal(csMap.page, `本题 Q${q.id} 定位：${csMap.note}`);
+    }
 
     // Study panels
     const zhPanel = document.getElementById("zh-panel");

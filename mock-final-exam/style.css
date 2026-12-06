@@ -267,6 +267,8 @@ body {
   cursor: pointer;
 }
 .study-btn:hover { background: #e9ecef; }
+.study-btn-cs { border-color: #fcc419; background: #fff9db; color: #8c5a00; }
+.study-btn-cs:hover { background: #ffec99; }
 .study-btn-concept { border-color: #74c0fc; background: #e7f5ff; color: #1864ab; }
 .study-btn-concept:hover { background: #d0ebff; }
 .study-btn-sol { border-color: #b2f2bb; background: #ebfbee; color: #2b8a3e; }
@@ -465,3 +467,54 @@ body {
   font-size: 13.5px;
 }
 #ref-iframe { flex: 1; width: 100%; border: none; }
+
+/* Cheat Sheet Slide-over Viewer */
+.cs-modal-sheet { width: min(1120px, 96vw); }
+.cs-pointer-hint {
+  display: inline-block;
+  margin-left: 10px;
+  padding: 2px 9px;
+  border-radius: 999px;
+  background: #ffd43b;
+  color: #212529;
+  font-size: 12px;
+  font-weight: 700;
+}
+.cs-pointer-hint:empty { display: none; }
+.cs-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding: 8px 14px;
+  background: #f1f3f5;
+  border-bottom: 1px solid var(--pl-border);
+}
+.cs-tab {
+  border: 1px solid #ced4da;
+  background: #fff;
+  color: #343a40;
+  border-radius: 6px;
+  padding: 6px 11px;
+  font-size: 12.5px;
+  font-weight: 600;
+  cursor: pointer;
+}
+.cs-tab.active {
+  background: #123d65;
+  border-color: #123d65;
+  color: #fff;
+}
+.cs-viewer {
+  flex: 1;
+  overflow: auto;
+  background: #dee2e6;
+  padding: 14px;
+  text-align: center;
+}
+.cs-viewer img {
+  max-width: 100%;
+  height: auto;
+  background: #fff;
+  box-shadow: 0 4px 18px rgba(0,0,0,0.18);
+  border-radius: 4px;
+}

@@ -29,8 +29,9 @@
       <span class="pl-brand" id="nav-home">PrairieLearn</span>
       <span class="pl-course">ECE 6143, Fa26</span>
       <button class="pl-nav-link" id="nav-overview-btn">Assessment overview</button>
+      <button class="pl-nav-link" id="nav-cs-btn">📋 4页 Cheat Sheet</button>
       <button class="pl-nav-link" id="nav-ref-btn">Q1 API Docs</button>
-      <a class="pl-nav-link" href="./assets/ECE6143_Final_Mock_Exam_E2.pdf" target="_blank" rel="noopener"> Printable PDF</a>
+      <a class="pl-nav-link" href="./assets/ECE6143_Final_Mock_Exam_E2.pdf" target="_blank" rel="noopener">Exam PDF</a>
     </div>
     <div class="pl-nav-right">
       <label class="mode-pill" title="Toggle Chinese translation alongside English prompts">
@@ -102,6 +103,7 @@
             <div class="pl-card-body">
               <!-- Study Helper Toolbar (边刷题边学知识点) -->
               <div class="study-toolbar">
+                <button type="button" class="study-btn study-btn-cs" id="open-q-cs-btn">📋 对照 Cheat Sheet</button>
                 <button type="button" class="study-btn" id="toggle-zh-btn">1. 原题中文直译</button>
                 <button type="button" class="study-btn study-btn-concept" id="toggle-concept-btn">2. 对应课件知识点提示 (不剧透答案)</button>
                 <button type="button" class="study-btn study-btn-sol" id="toggle-sol-btn">3. 查看完整标准解析</button>
@@ -181,6 +183,33 @@
       </div>
     </section>
   </main>
+
+  <!-- Slide-over Modal for 4-Page Final Exam Cheat Sheet -->
+  <div id="cs-modal" class="ref-modal" hidden>
+    <div class="ref-modal-backdrop" id="cs-modal-backdrop"></div>
+    <div class="ref-modal-sheet cs-modal-sheet">
+      <div class="ref-modal-header">
+        <div>
+          <strong>📋 ECE-GY 6143 Final Exam 4-Page Cheat Sheet (2张双面考场速查纸)</strong>
+          <span id="cs-pointer-hint" class="cs-pointer-hint"></span>
+        </div>
+        <div>
+          <a href="./assets/cheatsheet/ECE6143_Final_CheatSheet_4pages_Letter.pdf" target="_blank" rel="noopener" class="btn-xs" style="text-decoration:none; margin-right:6px">Letter PDF ↗</a>
+          <a href="./assets/cheatsheet/ECE6143_Final_CheatSheet_4pages_A4.pdf" target="_blank" rel="noopener" class="btn-xs" style="text-decoration:none; margin-right:8px">A4 PDF ↗</a>
+          <button type="button" class="btn-xs btn-danger-outline" id="close-cs-modal">Close ✕</button>
+        </div>
+      </div>
+      <div class="cs-tabs" id="cs-tabs">
+        <button type="button" class="cs-tab active" data-page="1">第 1 页 · 手算 / LogReg / 公平性 / NN &amp; CNN (A1–A6)</button>
+        <button type="button" class="cs-tab" data-page="2">第 2 页 · 模型家族 W6–11 / 方向总表 / One-SE (B1–B6)</button>
+        <button type="button" class="cs-tab" data-page="3">第 3 页 · 编程铁律 + 小代码题 PyTorch &amp; Sklearn (C1–C4)</button>
+        <button type="button" class="cs-tab" data-page="4">第 4 页 · 20分压轴大题四步骨架 &amp; 报错急救 (D1–D6)</button>
+      </div>
+      <div class="cs-viewer" id="cs-viewer">
+        <img id="cs-page-img" src="./assets/cheatsheet/page-1.png" alt="Final Exam Cheat Sheet Page" />
+      </div>
+    </div>
+  </div>
 
   <!-- Slide-over Modal for Q1 Reference Documentation -->
   <div id="ref-modal" class="ref-modal" hidden>
