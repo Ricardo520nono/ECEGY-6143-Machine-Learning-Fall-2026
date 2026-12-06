@@ -26,6 +26,9 @@ assignments/**/submissions/
 *.docx
 *.pptx
 *.zip
+# Allow self-authored mock final exam public assets
+!mock-final-exam/assets/
+!mock-final-exam/assets/**
 # Temporary authoring data stays outside version control
 draft_*/
 tmp/

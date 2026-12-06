@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Mock E2 — ECE 6143 | PrairieLearn Practice</title>
+  <link rel="stylesheet" href="../reference-site/vendor/katex/katex.min.css" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <!-- Password Gate Overlay (Password: 123) -->
+  <div id="auth-overlay" class="auth-overlay">
+    <div class="auth-card">
+      <div class="auth-badge">PrairieLearn Simulation · ECE-GY 6143</div>
+      <h1>Mock E2: Practice Final Exam</h1>
+      <p class="auth-sub">NYU Introduction to Machine Learning (Fall 2026 · W1–W11 Cumulative Scope)</p>
+      <form id="auth-form">
+        <label for="auth-input">Access Password</label>
+        <input id="auth-input" type="password" placeholder="Enter password..." autocomplete="off" autofocus />
+        <div id="auth-err" class="auth-err" hidden>Incorrect password. Please try again.</div>
+        <button type="submit" class="btn btn-primary btn-block">Unlock Exam Environment</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Top PrairieLearn Dark Navbar -->
+  <header class="pl-navbar">
+    <div class="pl-nav-left">
+      <span class="pl-brand" id="nav-home">PrairieLearn</span>
+      <span class="pl-course">ECE 6143, Fa26</span>
+      <button class="pl-nav-link" id="nav-overview-btn">Assessment overview</button>
+      <button class="pl-nav-link" id="nav-ref-btn">Q1 API Docs</button>
+      <a class="pl-nav-link" href="./assets/ECE6143_Final_Mock_Exam_E2.pdf" target="_blank" rel="noopener"> Printable PDF</a>
+    </div>
+    <div class="pl-nav-right">
+      <label class="mode-pill" title="Toggle Chinese translation alongside English prompts">
+        <input type="checkbox" id="global-zh-toggle" />
+        <span>中英双语模式</span>
+      </label>
+      <div class="timer-group">
+        <span id="timer-display" class="timer-display">120:00</span>
+        <button class="btn-xs" id="timer-toggle-btn">Start</button>
+        <button class="btn-xs" id="timer-reset-btn" title="Reset 120m timer">↺</button>
+      </div>
+      <button class="btn-xs btn-danger-outline" id="reset-all-btn" title="Clear all saved answers">Reset Exam</button>
+      <button class="btn-xs" id="lock-btn" title="Lock screen">Lock</button>
+    </div>
+  </header>
+
+  <!-- Main Content Container -->
+  <main class="pl-container">
+    <!-- VIEW 1: Assessment Overview -->
+    <section id="overview-view">
+      <div class="pl-card">
+        <div class="pl-card-header pl-header-blue">
+          <h2>Mock E2: Practice final exam</h2>
+          <span id="backend-badge" class="backend-badge">Static Mode</span>
+        </div>
+        <div class="pl-score-strip">
+          <div class="score-label">Total points: <strong id="total-score-text">0 / 100</strong></div>
+          <div class="progress-bar-wrap">
+            <div id="total-progress-bar" class="progress-bar-fill" style="width: 0%">0%</div>
+          </div>
+          <div class="score-meta">边刷题边学模式 · Unlimited practice attempts enabled</div>
+        </div>
+        <div class="pl-card-body">
+          <div class="pl-note-box">
+            <strong>Note:</strong>
+            <ul>
+              <li>You have <strong>120 minutes</strong> to complete the exam in real simulation mode, or you can work untimed question-by-question using <strong>中文直译</strong> and <strong>课件知识点提示</strong> on each page.</li>
+              <li>Permitted exam aids: 2 double-sided 8.5×11 sheets (4 pages), blank loose scrap paper, built-in Calculator / <a href="https://www.desmos.com/scientific" target="_blank" rel="noopener">Desmos</a> / <a href="https://www.wolframalpha.com/" target="_blank" rel="noopener">WolframAlpha</a>, Google Translate, and the <strong>Question 1 Reference Workspace</strong> (Data Operations Reference Sheet + official NumPy, pandas, SciPy, Matplotlib, scikit-learn, and PyTorch API docs).</li>
+              <li>Scope: Emphasizes <strong>Weeks 5–11</strong> while integrating <strong>Weeks 1–4</strong> foundations (Naive Bayes is explicitly excluded).</li>
+              <li>The exam is worth <strong>100 points</strong> (30 pts ML model basics + 25 pts Making choices + 25 pts Short questions + 20 pts Large coding question).</li>
+            </ul>
+          </div>
+
+          <table class="pl-overview-table">
+            <thead>
+              <tr>
+                <th style="width: 24%">Question</th>
+                <th style="width: 42%">Topic Preview</th>
+                <th style="width: 16%">Status</th>
+                <th style="width: 18%; text-align: right">Awarded points</th>
+              </tr>
+            </thead>
+            <tbody id="overview-tbody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- VIEW 2: Individual Question Page -->
+    <section id="question-view" hidden>
+      <div class="q-layout">
+        <!-- Left Main Question Column -->
+        <div class="q-main">
+          <div class="pl-card">
+            <div class="pl-card-header pl-header-blue">
+              <h2 id="q-header-title">Question 2</h2>
+              <span id="q-header-pts" class="q-pts-pill">5 points</span>
+            </div>
+            <div class="pl-card-body">
+              <!-- Study Helper Toolbar (边刷题边学知识点) -->
+              <div class="study-toolbar">
+                <button type="button" class="study-btn" id="toggle-zh-btn">1. 原题中文直译</button>
+                <button type="button" class="study-btn study-btn-concept" id="toggle-concept-btn">2. 对应课件知识点提示 (不剧透答案)</button>
+                <button type="button" class="study-btn study-btn-sol" id="toggle-sol-btn">3. 查看完整标准解析</button>
+              </div>
+
+              <!-- Collapsible Chinese Translation Box -->
+              <div id="zh-panel" class="study-panel zh-panel" hidden></div>
+
+              <!-- Collapsible Lecture Concept Box -->
+              <div id="concept-panel" class="study-panel concept-panel" hidden></div>
+
+              <!-- English Original Question Prompt -->
+              <div id="q-prompt" class="q-prompt"></div>
+
+              <!-- Interactive Input Area -->
+              <div id="q-inputs" class="q-inputs"></div>
+
+              <!-- Action Bar -->
+              <div id="q-actions" class="q-actions">
+                <button type="button" class="btn btn-primary" id="save-grade-btn">Save &amp; Grade</button>
+                <button type="button" class="btn btn-outline" id="clear-q-btn">Reset Question</button>
+              </div>
+
+              <!-- Instant Grading Feedback -->
+              <div id="q-feedback" class="q-feedback" hidden></div>
+
+              <!-- Collapsible Full Solution Walkthrough -->
+              <div id="sol-panel" class="study-panel sol-panel" hidden></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right PrairieLearn Sidebar -->
+        <aside class="q-sidebar">
+          <div class="pl-card">
+            <div class="pl-card-header pl-header-light">
+              <strong>Assessment · Mock E2</strong>
+            </div>
+            <div class="pl-card-body sidebar-body">
+              <div class="sidebar-row"><span>Status:</span> <span id="sb-status" class="badge badge-unanswered">unanswered</span></div>
+              <div class="sidebar-row"><span>Awarded points:</span> <strong id="sb-points">0 / 5</strong></div>
+              <div class="sidebar-row"><span>Source Week:</span> <span id="sb-week" class="week-tag">W4 + W8</span></div>
+              <hr />
+              <div class="sidebar-nav-btns">
+                <button type="button" class="btn btn-outline btn-sm" id="prev-q-btn">← Previous</button>
+                <button type="button" class="btn btn-outline btn-sm" id="next-q-btn">Next →</button>
+              </div>
+              <button type="button" class="btn btn-light btn-block btn-sm" id="back-overview-btn" style="margin-top:8px">Assessment overview</button>
+            </div>
+          </div>
+
+          <!-- Built-in Scientific Calculator -->
+          <div class="pl-card" style="margin-top: 14px">
+            <div class="pl-card-header pl-header-light">
+              <strong>Tools · Scientific Calculator</strong>
+            </div>
+            <div class="pl-card-body sidebar-body">
+              <div class="calc-help">Supports <code>exp(-1)</code>, <code>1/(1+exp(-z))</code>, <code>sqrt(25)</code>, <code>log(2)</code></div>
+              <div class="calc-row">
+                <input type="text" id="calc-input" placeholder="e.g. 1 / (1 + exp(-1))" />
+                <button type="button" class="btn btn-primary btn-sm" id="calc-eval-btn">=</button>
+              </div>
+              <div id="calc-output" class="calc-output">Result: —</div>
+            </div>
+          </div>
+
+          <!-- Personal Scratch Notes -->
+          <div class="pl-card" style="margin-top: 14px">
+            <div class="pl-card-header pl-header-light">
+              <strong>Personal Scratch Notes</strong>
+            </div>
+            <div class="pl-card-body sidebar-body">
+              <textarea id="scratch-notes" rows="6" placeholder="Write formulas, intermediate steps, or mistakes to remember... (auto-saved)"></textarea>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <!-- Slide-over Modal for Q1 Reference Documentation -->
+  <div id="ref-modal" class="ref-modal" hidden>
+    <div class="ref-modal-backdrop" id="ref-modal-backdrop"></div>
+    <div class="ref-modal-sheet">
+      <div class="ref-modal-header">
+        <strong>Question 1 Workspace · Data Operations Sheet &amp; Official Python/ML API Reference</strong>
+        <div>
+          <a href="../reference-site/index.html" target="_blank" rel="noopener" class="btn-xs" style="text-decoration:none; margin-right:8px">Open in New Tab ↗</a>
+          <button type="button" class="btn-xs btn-danger-outline" id="close-ref-modal">Close ✕</button>
+        </div>
+      </div>
+      <iframe id="ref-iframe" src="about:blank" title="Q1 API Reference"></iframe>
+    </div>
+  </div>
+
+  <script src="../reference-site/vendor/katex/katex.min.js"></script>
+  <script src="./questions.js"></script>
+  <script src="./app.js"></script>
+</body>
+</html>
